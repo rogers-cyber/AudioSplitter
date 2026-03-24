@@ -10,7 +10,7 @@ WINDOWS DOWNLOAD (EXE)
 
 Download the latest Windows executable from GitHub Releases:
 
-https://github.com/matetools/AudioSplitter/releases
+https://github.com/rogers-cyber/AudioSplitter/releases
 
 - No Python installation required
 - Standalone executable for Windows
@@ -74,7 +74,7 @@ INSTALLATION (SOURCE CODE)
 
 1. Clone the repository:
 
-git clone https://github.com/matetools/AudioSplitter.git
+git clone https://github.com/rogers-cyber/AudioSplitter.git
 cd AudioSplitter
 
 2. Install required dependencies:
